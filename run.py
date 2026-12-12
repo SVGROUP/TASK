@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 from taskmanage.app import main
 
-ver = "2026-12-09 13:29:46"
-ts = 1796794186
+ver = "2026-12-12 17:33:25"
+ts = 1797068005
 if __name__ == "__main__":
     import os
     os.environ["TASKMANAGE_VERSION"] = ver
