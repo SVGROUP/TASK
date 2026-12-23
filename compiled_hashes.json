@@ -139,9 +139,9 @@
     "aarch64::web/quiz/app.js": "f0c1f0c5f255ae2a9ff9527a3dfb2c83",
     "aarch64::web/quiz/style.css": "3d567a4be877952913fbe030afd89ce4",
     "x86_64::./taskmanage/quiz/csv_import.py": "c4f977920eff706a21ac98c2b1e5495e",
-    "x86_64::./taskmanage/quiz/generator.py": "16f9b6fcdcf07e324b71960ef1f044eb",
+    "x86_64::./taskmanage/quiz/generator.py": "e28ad3b90f7ad511e79e774bca7f9780",
     "aarch64::./taskmanage/quiz/csv_import.py": "c4f977920eff706a21ac98c2b1e5495e",
-    "aarch64::./taskmanage/quiz/generator.py": "16f9b6fcdcf07e324b71960ef1f044eb",
+    "aarch64::./taskmanage/quiz/generator.py": "e28ad3b90f7ad511e79e774bca7f9780",
     "x86_64::./taskmanage/quiz/ocr.py": "8c81c0a8c0b6a4f37a531a7bcebd0af5",
     "x86_64::./taskmanage/quiz/practice.py": "2329f0a128de3fbd8c23c7382d5cb40a",
     "x86_64::./migrate_quiz_practice.py": "efd8cabcec3399614fa8d41cb767d333",
@@ -193,7 +193,8 @@
     "x86_64::web/shared/js/review_note_bbcode.js": "e97405f0f14d71864ba0634d7fe88898",
     "aarch64::web/shared/js/review_note_bbcode.js": "e97405f0f14d71864ba0634d7fe88898",
     "x86_64::./taskmanage/quiz/backup.py": "fff68c4ed91233f2d9a84c87bfd25b09",
-    "aarch64::./taskmanage/quiz/backup.py": "fff68c4ed91233f2d9a84c87bfd25b09"
+    "aarch64::./taskmanage/quiz/backup.py": "fff68c4ed91233f2d9a84c87bfd25b09",
+    "aarch64::release/taskmanage/quiz/generator.cpython-313-x86_64-linux-gnu.so": "c9ad4b30785e5a24e166a48e4a355968"
   },
-  "last_git_commit": "03f8d515804f61ed571c26774319f01f34bd7c57"
+  "last_git_commit": "405587ea002c2991bafb04dc095e910f2f535588"
 }
